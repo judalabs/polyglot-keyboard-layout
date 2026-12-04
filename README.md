@@ -7,13 +7,7 @@ Polyglot is an experimental ergonomic keyboard layout designed for multilingual 
 The layout has been evaluated in English, Portuguese, Spanish, Italian and French using the [Cyanophage Keyboard Layout Analyzer](https://cyanophage.github.io/).
 
 ## Layout
-
-```text
-f c m r j       x p u ' q ;
-d s t h v       k n i a o /
-z g w l =       - b y , .
-      spc mod   bsp e
-```
+<img width="607" height="197" alt="image" src="https://github.com/user-attachments/assets/41c75a3e-1cb0-47f8-b0fa-682f4c5c23ad" />
 
 - **Right thumb:** E
 - **Left thumb:** Space
