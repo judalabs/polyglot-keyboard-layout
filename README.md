@@ -12,7 +12,6 @@ The layout has been evaluated in English, Portuguese, Spanish, Italian and Frenc
 f c m r j       x p u ' q ;
 d s t h v       k n i a o /
 z g w l =       - b y , .
-
       spc mod   bsp e
 ```
 
