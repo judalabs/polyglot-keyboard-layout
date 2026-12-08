@@ -1,8 +1,8 @@
-# Polyglot
+# PolyGLoT 
 
 **A multilingual ergonomic thumb-alpha keyboard layout designed as a foundation for language-specific optimization.**
 
-Polyglot is an experimental keyboard layout designed to establish a balanced ergonomic foundation across multiple languages, while maintaining a consistent architecture that can be further optimized for individual languages.
+PolyGLoT is an experimental keyboard layout designed to establish a balanced ergonomic foundation across multiple languages, while maintaining a consistent architecture that can be further optimized for individual languages.
 
 Currently, its scope includes English, Portuguese, Spanish, French, Italian, and German.
 
@@ -12,11 +12,11 @@ Despite being designed as a multilingual foundation, Polyglot achieves expressiv
 
 Achieving strong results in both metrics simultaneously is noteworthy, especially considering that English is only one of the six languages considered in the project's design.
 
-[**Explore Polyglot on LayerBench**](https://layerbench.github.io/)
+[**PolyGLoT on LayerBench**](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot)
 
 ## Design philosophy
 
-Polyglot prioritizes a balanced combination of:
+PolyGLoT prioritizes a balanced combination of:
 
 - **Low same-finger usage:** Minimize same-finger bigrams (SFB) and repetitive finger movements.
 - **Hand alternation:** Encourage efficient alternation between hands.
@@ -56,6 +56,6 @@ Current and potential areas of development include:
 
 ## Feedback and contributions
 
-Polyglot is an ongoing experiment. Feedback, alternative arrangements, benchmark experiments, and ideas for language-specific variants are welcome.
+PolyGLoT is an ongoing experiment. Feedback, alternative arrangements, benchmark experiments, and ideas for language-specific variants are welcome.
 
 Feel free to open an issue or submit a pull request.
