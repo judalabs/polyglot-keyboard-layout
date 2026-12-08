@@ -31,7 +31,7 @@ The goal is not to maximize a single metric for one language, but to establish a
 
 An important direction for Polyglot is the development of a common standard for language-specific branches (mini-variants).
 
-Rather than creating completely independent layouts for each language, the idea is to preserve Polyglot's core architecture and ergonomic principles while allowing targeted adaptations based on individual language characteristics.
+Rather than creating completely independent layouts for each language, the idea is to preserve PolyGLoT's core architecture and ergonomic principles while allowing targeted adaptations based on individual language characteristics.
 
 For example:
 
