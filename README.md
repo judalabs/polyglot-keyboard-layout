@@ -8,7 +8,7 @@ Currently, its scope includes English, Portuguese, Spanish, French, Italian, and
 
 ## LayerBench results
 
-Despite being designed as a multilingual foundation, Polyglot achieves particularly competitive results in English, considering Effort and Same-Finger Bigrams (SFB).
+Despite being designed as a multilingual foundation, Polyglot achieves expressive results in English, considering Effort and Same-Finger Bigrams (SFB).
 
 Achieving strong results in both metrics simultaneously is noteworthy, especially considering that English is only one of the six languages considered in the project's design.
 
