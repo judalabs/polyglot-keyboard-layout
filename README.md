@@ -75,7 +75,9 @@ Achieving strong results in both metrics simultaneously is noteworthy, especiall
 [PolyGLoT on LayerBench](https://layerbench.github.io/)
 [PolyGLoT on LayerBench](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot-2t)
 
-### Comparisons (EN)
+### Comparisons 
+
+#### English
 | Metric | **PolyGLoT** | **PolyGLoT-2T** | QWERTY | Dvorak | Colemak-DH | Hands Down Neu | SNTH | Sturdy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Effort ↓ | **442.53** | **437.71** | 1245.37 | 764.03 | 522.87 | 534.32 | 443.39 | 567.22 |
@@ -88,6 +90,76 @@ Achieving strong results in both metrics simultaneously is noteworthy, especiall
 | Redirects ↓ | **3.07%** | **3.37%** | 13.24% | 3.04% | 10.51% | 2.59% | 4.50% | 5.42% |
 | Pinky Off Home ↓ | **4.38%** | **5.71%** | 2.38% | 4.59% | 0.24% | 3.17% | 4.79% | 2.47% |
 | Hand Balance ↓ | **15.59%** | **11.43%** | 14.88% | 10.15% | 4.24% | 5.24% | 3.31% | 10.71% |
+
+#### Portuguese
+| Metric | **PolyGLoT** | **PolyGLoT-2T** | Romak | Magic Romak |
+|---|---:|---:|---:|---:|
+| Effort ↓ | **476.41** | **460.13** | 410.52 | 344.67 |
+| SFB ↓ | **0.57%** | **0.55%** | 1.65% | 1.70% |
+| SFS ↓ | **5.30%** | **4.81%** | 7.85% | 7.52% |
+| LSB ↓ | **0.29%** | **0.29%** | 0.75% | 0.00% |
+| FSB ↓ | **0.10%** | **0.10%** | 0.16% | 0.14% |
+| Inward Rolls ↑ | **22.99%** | **23.21%** | 25.75% | 26.20% |
+| Outward Rolls ↑ | **13.98%** | **14.35%** | 17.63% | 17.40% |
+| Redirects ↓ | **3.29%** | **3.35%** | 10.16% | 10.88% |
+| Pinky Off Home ↓ | **5.90%** | **6.90%** | 0.07% | 0.00% |
+| Hand Balance ↓ | **8.54%** | **5.26%** | 19.66% | 19.26% |
+
+#### Spanish
+| Metric | **PolyGLoT** | **PolyGLoT-2T** | T-34 | Hands Down Gold |
+|---|---:|---:|---:|---:|
+| Effort ↓ | **475.64** | **453.76** | 613.31 | 429.81 |
+| SFB ↓ | **0.54%** | **0.44%** | 0.50% | 2.41% |
+| SFS ↓ | **5.14%** | **4.52%** | 7.71% | 9.40% |
+| LSB ↓ | **0.12%** | **0.12%** | 2.43% | 0.95% |
+| FSB ↓ | **0.16%** | **0.14%** | 0.01% | 0.54% |
+| Inward Rolls ↑ | **22.23%** | **21.86%** | 28.09% | 19.80% |
+| Outward Rolls ↑ | **12.47%** | **12.63%** | 15.52% | 10.66% |
+| Redirects ↓ | **2.68%** | **2.88%** | 9.28% | 2.66% |
+| Pinky Off Home ↓ | **6.96%** | **7.98%** | 2.95% | 0.70% |
+| Hand Balance ↓ | **14.70%** | **10.90%** | 8.13% | 3.52% |
+
+#### French
+| Metric | **PolyGLoT** | **PolyGLoT-2T** |
+|---|---:|---:|
+| Effort ↓ | **502.25** | **487.45** |
+| SFB ↓ | **1.13%** | **0.87%** |
+| SFS ↓ | **5.32%** | **4.52%** |
+| LSB ↓ | **0.28%** | **0.28%** |
+| FSB ↓ | **0.11%** | **0.12%** |
+| Inward Rolls ↑ | **26.08%** | **26.35%** |
+| Outward Rolls ↑ | **20.07%** | **21.28%** |
+| Redirects ↓ | **4.20%** | **3.80%** |
+| Pinky Off Home ↓ | **5.76%** | **7.14%** |
+| Hand Balance ↓ | **23.35%** | **20.23%** |
+
+#### German
+| Metric | **PolyGLoT** | **PolyGLoT-2T** |
+|---|---:|---:|
+| Effort ↓ | **499.70** | **492.21** |
+| SFB ↓ | **1.61%** | **0.86%** |
+| SFS ↓ | **5.40%** | **5.09%** |
+| LSB ↓ | **0.43%** | **0.43%** |
+| FSB ↓ | **0.04%** | **0.04%** |
+| Inward Rolls ↑ | **22.27%** | **25.75%** |
+| Outward Rolls ↑ | **16.75%** | **18.26%** |
+| Redirects ↓ | **4.67%** | **5.58%** |
+| Pinky Off Home ↓ | **5.08%** | **5.17%** |
+| Hand Balance ↓ | **24.95%** | **23.62%** |
+
+#### Italian
+| Metric | **PolyGLoT** | **PolyGLoT-2T** | QWERTY | Hands Down Vibranium |
+|---|---:|---:|---:|---:|
+| Effort ↓ | **439.56** | **419.89** | 1098.64 | 441.01 |
+| SFB ↓ | **1.10%** | **0.90%** | 6.17% | 1.23% |
+| SFS ↓ | **5.12%** | **4.19%** | 9.16% | 7.47% |
+| LSB ↓ | **0.18%** | **0.18%** | 5.37% | 0.71% |
+| FSB ↓ | **0.07%** | **0.08%** | 0.66% | 0.65% |
+| Inward Rolls ↑ | **20.52%** | **21.60%** | 18.47% | 27.26% |
+| Outward Rolls ↑ | **14.03%** | **15.05%** | 17.19% | 7.87% |
+| Redirects ↓ | **3.73%** | **2.25%** | 13.42% | 0.75% |
+| Pinky Off Home ↓ | **5.93%** | **6.15%** | 4.30% | 2.61% |
+| Hand Balance ↓ | **11.37%** | **8.66%** | 9.43% | 6.99% |
 
 
 ## Design philosophy
@@ -137,3 +209,7 @@ Current and potential areas of development include:
 PolyGLoT is an ongoing experiment. Feedback, alternative arrangements, benchmark experiments, and ideas for language-specific variants are welcome.
 
 Feel free to open an issue or submit a pull request.
+
+
+## References
+https://layerbench.github.io/
