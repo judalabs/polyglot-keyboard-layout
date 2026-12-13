@@ -1,45 +1,87 @@
-# PolyGLoT 
+# PolyGLoT
 
-**A multilingual ergonomic thumb-alpha keyboard layout designed as a foundation for language-specific optimization.**
+A multilingual ergonomic thumb-alpha keyboard layout designed as a foundation for language-specific optimization.
 
-PolyGLoT is an experimental keyboard layout designed to establish a balanced ergonomic foundation across multiple languages, while maintaining a consistent architecture that can be further optimized for individual languages. 
-<img width="779" height="442" alt="Screenshot From 2026-12-08 11-06-29" src="https://github.com/user-attachments/assets/c2402944-1ad8-4adf-92c3-42b6f14191a4" />
-<img width="779" height="442" alt="Screenshot From 2026-12-08 11-06-33" src="https://github.com/user-attachments/assets/019b342f-15dd-4f67-a32c-801d3e20e731" />
-<img width="779" height="442" alt="Screenshot From 2026-12-08 11-06-34" src="https://github.com/user-attachments/assets/2d43ad77-7e75-4137-8143-4b5772309255" />
-<img width="779" height="442" alt="Screenshot From 2026-12-08 11-06-37" src="https://github.com/user-attachments/assets/86f264a0-9494-4af8-ae6a-42581ceeec89" />
+PolyGLoT is an experimental keyboard layout designed to establish a balanced ergonomic foundation across multiple languages, while maintaining a consistent architecture that can be further optimized for individual languages.
+
+Its current scope includes English, Portuguese, Spanish, French, Italian, and German.
+
+Its design focuses on:
+- Low same-finger usage.
+- Efficient hand alternation.
+- Comfortable inward rolls.
+- Reduced outward rolls and redirects.
+- Balanced finger workload.
+
+## Layout versions
+
+PolyGLoT has two main layout versions, exploring different ways to distribute workload between the fingers and thumbs.
+
+### PolyGLoT — Original
+The original version establishes the multilingual ergonomic baseline.
+<img width="1189" height="462" alt="image" src="https://github.com/user-attachments/assets/630db146-666a-4f42-8c37-a2380c16676d" />
 
 
+### PolyGLoT 2T — Two-Thumb
+<img width="1206" height="455" alt="image" src="https://github.com/user-attachments/assets/06de95a8-b1e5-4bd1-89a0-bb2b950cedd5" />
+The 2T version explores a more extensive use of both thumbs, moving some frequently used characters away from the regular finger columns.
 
-Currently, its scope includes English, Portuguese, Spanish, French, Italian, and German.
+Its main changes are:
+
+**1. Q defaults to QU**
+
+The letter `q` is overwhelmingly followed by `u` in the languages considered. Instead of requiring two separate keystrokes for this frequent combination, the Q key produces `qu` directly.
+
+A tap dance provides access to standalone `q` when needed, preserving compatibility with words and foreign terms that do not follow the usual pattern.
+
+**2. C moved to a thumb key**
+
+The letter `c` was moved to a thumb position to eliminate the main same-finger bigram identified in the previous arrangement.
+
+This is particularly relevant because reducing repetitive same-finger movements is one of PolyGLoT's core ergonomic goals.
+
+**3. Greater use of both thumbs**
+
+The 2T arrangement makes more deliberate use of thumb keys to redistribute workload away from the regular fingers.
+
+The goal is not simply to maximize thumb usage, but to find a better balance between thumb activity, finger movement, rolls, and same-finger sequences.
+
+**4. Space-aware thumb bigram optimization**
+
+When evaluating thumb usage, spaces must also be considered as part of the typing corpus.
+
+Moving frequently used characters to thumb keys can introduce additional same-finger bigrams involving the space key. Examples include `c + space` and `é + space`, when both characters and the space key are assigned to the same thumb.
+
+These sequences may increase SFB even when letter-to-letter bigram statistics look favorable.
+
+One possible mitigation is a `ce` macro that outputs a space, allowing the user to avoid directly typing certain letter-space sequences with the same thumb.
+
+This highlights an important consideration in thumb-based layouts: ergonomic evaluation should include character-to-space transitions, not just letter combinations.
+
+### Design trade-offs
+
+The two versions are evaluated across multiple languages and ergonomic metrics.
+
+The 2T version is not intended to be universally superior in every metric. Changes in key placement can affect hand alternation, rolls, redirects, finger travel, and thumb activity differently depending on the language.
+
+The goal is to understand these trade-offs and identify a configuration that performs well across the supported languages.
 
 ## LayerBench results
 
-Despite being designed as a multilingual foundation, Polyglot achieves expressive results in English, considering Effort and Same-Finger Bigrams (SFB).
+Despite being designed as a multilingual foundation, PolyGLoT achieves strong results in English, considering Effort and Same-Finger Bigrams (SFB).
 
 Achieving strong results in both metrics simultaneously is noteworthy, especially considering that English is only one of the six languages considered in the project's design.
 
-[**PolyGLoT on LayerBench**](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot)
+[PolyGLoT on LayerBench](https://layerbench.github.io/)
 
 ### Comparisons
-**qwerty: en**
-<img width="1440" height="827" alt="Screenshot From 2026-12-08 11-07-08" src="https://github.com/user-attachments/assets/008aa871-3b82-434c-808f-0c77d46727be" />
 
-**Dvorak: en**
-<img width="1440" height="827" alt="Screenshot From 2026-12-08 11-08-28" src="https://github.com/user-attachments/assets/49c95060-6b39-4e6e-afc2-eb01879e4c19" />
-
-**Colemak-DH**
-<img width="1440" height="827" alt="Screenshot From 2026-12-08 11-08-33" src="https://github.com/user-attachments/assets/752d671b-9013-4941-bec9-7dab09165d5f" />
-
-**Hands Down Neu**
-<img width="1440" height="827" alt="Screenshot From 2026-12-08 11-07-22" src="https://github.com/user-attachments/assets/18fbe7d4-544c-4c0b-a7b9-e163e571b8cc" />
-
-**SNTH: en**
-<img width="1440" height="827" alt="Screenshot From 2026-12-08 11-09-06" src="https://github.com/user-attachments/assets/ca58b94c-7e14-4bf4-bbf9-359e60b98055" />
-
-**Magic Romak: en**
-<img width="1440" height="827" alt="Screenshot From 2026-12-08 11-08-14" src="https://github.com/user-attachments/assets/046cfb79-b8ff-4ece-9642-9deb2bd62cf6" />
-
-
+- QWERTY: English
+- Dvorak: English
+- Colemak-DH
+- Hands Down Neu
+- SNTH: English
+- Magic Romak: English
 
 ## Design philosophy
 
@@ -51,12 +93,13 @@ PolyGLoT prioritizes a balanced combination of:
 - **Fewer outward rolls:** Reduce less desirable outward movements.
 - **Fewer redirects:** Minimize awkward directional changes between consecutive keystrokes.
 - **Balanced finger distribution:** Avoid concentrating excessive workload on individual fingers.
+- **Thumb utilization:** Make effective use of thumb keys without introducing excessive thumb repetition.
 
 The goal is not to maximize a single metric for one language, but to establish a strong ergonomic baseline that works reasonably well across different languages.
 
 ## Language-specific variants
 
-An important direction for Polyglot is the development of a common standard for language-specific branches (mini-variants).
+An important direction for PolyGLoT is the development of a common standard for language-specific branches (mini-variants).
 
 Rather than creating completely independent layouts for each language, the idea is to preserve PolyGLoT's core architecture and ergonomic principles while allowing targeted adaptations based on individual language characteristics.
 
@@ -74,7 +117,8 @@ The goal is to make specialized layouts easier to develop while retaining a fami
 
 Current and potential areas of development include:
 
-- Refining the multilingual base layout.
+- Refining both multilingual layout versions.
+- Comparing the ergonomic trade-offs of different thumb arrangements.
 - Improving accented-character mappings.
 - Establishing guidelines for language-specific variants.
 - Exploring language-specific optimization without compromising the core architecture.
