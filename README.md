@@ -23,8 +23,8 @@ The original version establishes the multilingual ergonomic baseline.
 
 
 ### PolyGLoT 2T — Two-Thumb
-<img width="1206" height="455" alt="image" src="https://github.com/user-attachments/assets/06de95a8-b1e5-4bd1-89a0-bb2b950cedd5" />
 The 2T version explores a more extensive use of both thumbs, moving some frequently used characters away from the regular finger columns.
+<img width="1206" height="455" alt="image" src="https://github.com/user-attachments/assets/06de95a8-b1e5-4bd1-89a0-bb2b950cedd5" />
 
 Its main changes are:
 
@@ -73,15 +73,22 @@ Despite being designed as a multilingual foundation, PolyGLoT achieves strong re
 Achieving strong results in both metrics simultaneously is noteworthy, especially considering that English is only one of the six languages considered in the project's design.
 
 [PolyGLoT on LayerBench](https://layerbench.github.io/)
+[PolyGLoT on LayerBench](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot-2t)
 
-### Comparisons
+### Comparisons (EN)
+| Metric | **PolyGLoT** | **PolyGLoT-2T** | QWERTY | Dvorak | Colemak-DH | Hands Down Neu | SNTH | Sturdy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Effort ↓ | **442.53** | **437.71** | 1245.37 | 764.03 | 522.87 | 534.32 | 443.39 | 567.22 |
+| SFB ↓ | **0.61%** | **0.47%** | 5.41% | 2.19% | 1.13% | 0.96% | 0.49% | 0.78% |
+| SFS ↓ | **5.35%** | **4.90%** | 10.39% | 7.04% | 8.61% | 8.45% | 5.15% | 6.33% |
+| LSB ↓ | **0.36%** | **0.36%** | 7.13% | 1.41% | 1.95% | 2.04% | 0.76% | 2.19% |
+| FSB ↓ | **0.13%** | **0.16%** | 0.88% | 0.09% | 0.22% | 0.63% | 0.18% | 0.14% |
+| Inward Rolls ↑ | **25.63%** | **25.74%** | 20.28% | 23.93% | 25.87% | 32.28% | 29.81% | 23.44% |
+| Outward Rolls ↑ | **20.96%** | **21.85%** | 17.25% | 15.46% | 21.10% | 10.93% | 15.72% | 24.50% |
+| Redirects ↓ | **3.07%** | **3.37%** | 13.24% | 3.04% | 10.51% | 2.59% | 4.50% | 5.42% |
+| Pinky Off Home ↓ | **4.38%** | **5.71%** | 2.38% | 4.59% | 0.24% | 3.17% | 4.79% | 2.47% |
+| Hand Balance ↓ | **15.59%** | **11.43%** | 14.88% | 10.15% | 4.24% | 5.24% | 3.31% | 10.71% |
 
-- QWERTY: English
-- Dvorak: English
-- Colemak-DH
-- Hands Down Neu
-- SNTH: English
-- Magic Romak: English
 
 ## Design philosophy
 
