@@ -20,6 +20,9 @@ PolyGLoT has two main layout versions, exploring different ways to distribute wo
 ### PolyGLoT — Original
 The original version establishes the multilingual ergonomic baseline.
 <img width="1189" height="462" alt="image" src="https://github.com/user-attachments/assets/630db146-666a-4f42-8c37-a2380c16676d" />
+<img width="1171" height="512" alt="image" src="https://github.com/user-attachments/assets/6ce7f434-9eaa-481f-b582-d086da44a6e1" />
+<img width="1171" height="512" alt="image" src="https://github.com/user-attachments/assets/e94aa32e-ed63-4704-95fa-aaa8366f1170" />
+
 
 
 ### PolyGLoT 2T — Two-Thumb
@@ -134,18 +137,18 @@ Achieving strong results in both metrics simultaneously is noteworthy, especiall
 | Hand Balance ↓ | **23.35%** | **20.23%** |
 
 #### German
-| Metric | **PolyGLoT** | **PolyGLoT-2T** |
-|---|---:|---:|
-| Effort ↓ | **499.70** | **492.21** |
-| SFB ↓ | **1.61%** | **0.86%** |
-| SFS ↓ | **5.40%** | **5.09%** |
-| LSB ↓ | **0.43%** | **0.43%** |
-| FSB ↓ | **0.04%** | **0.04%** |
-| Inward Rolls ↑ | **22.27%** | **25.75%** |
-| Outward Rolls ↑ | **16.75%** | **18.26%** |
-| Redirects ↓ | **4.67%** | **5.58%** |
-| Pinky Off Home ↓ | **5.08%** | **5.17%** |
-| Hand Balance ↓ | **24.95%** | **23.62%** |
+| Metric | **PolyGLoT** | **PolyGLoT-2T** | QWERTY | Neo 2 |
+|---|---:|---:|---:|---:|
+| Effort ↓ | **499.70** | **492.21** | 1269.02 | 565.49 |
+| SFB ↓ | **1.61%** | **0.86%** | 7.50% | 3.37% |
+| SFS ↓ | **5.40%** | **5.09%** | 11.65% | 6.26% |
+| LSB ↓ | **0.43%** | **0.43%** | 9.84% | 1.89% |
+| FSB ↓ | **0.04%** | **0.04%** | 0.39% | 0.22% |
+| Inward Rolls ↑ | **22.27%** | **25.75%** | 18.27% | 16.46% |
+| Outward Rolls ↑ | **16.75%** | **18.26%** | 17.38% | 27.24% |
+| Redirects ↓ | **4.67%** | **5.58%** | 12.77% | 5.15% |
+| Pinky Off Home ↓ | **5.08%** | **5.17%** | 2.24% | 4.80% |
+| Hand Balance ↓ | **24.95%** | **23.62%** | 20.62% | 3.60% |
 
 #### Italian
 | Metric | **PolyGLoT** | **PolyGLoT-2T** | QWERTY | Hands Down Vibranium |
