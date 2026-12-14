@@ -175,9 +175,11 @@ PolyGLoT prioritizes a balanced combination of:
 - **Fewer outward rolls:** Reduce less desirable outward movements.
 - **Fewer redirects:** Minimize awkward directional changes between consecutive keystrokes.
 - **Balanced finger distribution:** Avoid concentrating excessive workload on individual fingers.
-- **Thumb utilization:** Make effective use of thumb keys without introducing excessive thumb repetition.
+- **Thumb utilization:** Make effective use of thumb keys to expand the available comfortable positions for frequently interacting characters. Moving E to the thumb frees a finger position for another vowel, allowing better vowel distribution and potentially reducing same-finger bigrams across languages. This is particularly relevant to Romance languages, where vowel combinations place additional demands on vowel distribution. However, thumb usage must remain balanced to avoid excessive thumb workload and repetitive activations.
 
 The goal is not to maximize a single metric for one language, but to establish a strong ergonomic baseline that works reasonably well across different languages.
+
+
 
 ## Language-specific variants
 
