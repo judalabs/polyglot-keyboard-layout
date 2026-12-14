@@ -19,14 +19,19 @@ PolyGLoT has two main layout versions, exploring different ways to distribute wo
 
 ### PolyGLoT — Original
 The original version establishes the multilingual ergonomic baseline.
+Base Layer
 <img width="1189" height="462" alt="image" src="https://github.com/user-attachments/assets/630db146-666a-4f42-8c37-a2380c16676d" />
+
+Accents Part 1(Mainly Portuguese, Spanish and French) Accents 
 <img width="1171" height="512" alt="image" src="https://github.com/user-attachments/assets/6ce7f434-9eaa-481f-b582-d086da44a6e1" />
+
+Accents Part 2(Mainly French & German) Accents
 <img width="1171" height="512" alt="image" src="https://github.com/user-attachments/assets/e94aa32e-ed63-4704-95fa-aaa8366f1170" />
 
 
-
 ### PolyGLoT 2T — Two-Thumb
-The 2T version explores a more extensive use of both thumbs, moving some frequently used characters away from the regular finger columns.
+The 2T version explores a more extensive use of both thumbs, moving some frequently used characters away from the regular finger columns. The only changed layer is the base.
+
 <img width="1206" height="455" alt="image" src="https://github.com/user-attachments/assets/06de95a8-b1e5-4bd1-89a0-bb2b950cedd5" />
 
 Its main changes are:
