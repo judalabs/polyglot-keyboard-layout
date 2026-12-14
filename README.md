@@ -1,4 +1,4 @@
-# PolyGLoT
+# PolyGLoT keyboard layout
 
 A multilingual ergonomic thumb-alpha keyboard layout designed as a foundation for language-specific optimization.
 
