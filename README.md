@@ -123,18 +123,18 @@ Achieving strong results in both metrics simultaneously is noteworthy, especiall
 | Hand Balance ↓ | **14.70%** | **10.90%** | 8.13% | 3.52% |
 
 #### French
-| Metric | **PolyGLoT** | **PolyGLoT-2T** |
-|---|---:|---:|
-| Effort ↓ | **502.25** | **487.45** |
-| SFB ↓ | **1.13%** | **0.87%** |
-| SFS ↓ | **5.32%** | **4.52%** |
-| LSB ↓ | **0.28%** | **0.28%** |
-| FSB ↓ | **0.11%** | **0.12%** |
-| Inward Rolls ↑ | **26.08%** | **26.35%** |
-| Outward Rolls ↑ | **20.07%** | **21.28%** |
-| Redirects ↓ | **4.20%** | **3.80%** |
-| Pinky Off Home ↓ | **5.76%** | **7.14%** |
-| Hand Balance ↓ | **23.35%** | **20.23%** |
+| Metric | **PolyGLoT** | **PolyGLoT-2T** | BÉPO |
+|---|---:|---:|---:|
+| Effort ↓ | **502.25** | **487.45** | 552.08 |
+| SFB ↓ | **1.13%** | **0.87%** | 1.79% |
+| SFS ↓ | **5.32%** | **4.52%** | 7.38% |
+| LSB ↓ | **0.28%** | **0.28%** | 0.80% |
+| FSB ↓ | **0.11%** | **0.12%** | 0.12% |
+| Inward Rolls ↑ | **26.08%** | **26.35%** | 25.23% |
+| Outward Rolls ↑ | **20.07%** | **21.28%** | 16.61% |
+| Redirects ↓ | **4.20%** | **3.80%** | 3.66% |
+| Pinky Off Home ↓ | **5.76%** | **7.14%** | 3.19% |
+| Hand Balance ↓ | **23.35%** | **20.23%** | 1.55% |
 
 #### German
 | Metric | **PolyGLoT** | **PolyGLoT-2T** | QWERTY | Neo 2 |
