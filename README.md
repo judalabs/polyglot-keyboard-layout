@@ -75,8 +75,7 @@ Despite being designed as a multilingual foundation, PolyGLoT achieves strong re
 
 Achieving strong results in both metrics simultaneously is noteworthy, especially considering that English is only one of the six languages considered in the project's design.
 
-[PolyGLoT on LayerBench](https://layerbench.github.io/)
-[PolyGLoT on LayerBench](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot-2t)
+[PolyGLoT](https://layerbench.github.io/) / [PolyGLoT-2T](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot-2t)
 
 ### Comparisons 
 
