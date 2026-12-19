@@ -21,39 +21,67 @@ Accents - Mainly Portuguese, Spanish and French
 
 Accents - Mainly French & German
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/1d5acb34-9b0a-4af3-ae33-f189b27143b1" />
+## Layout traits
+
+- **Multilingual architecture:** A shared base layout designed for English, Portuguese, Spanish, French, Italian, and German.
+
+- **Thumb-alpha:** The letter `E` is assigned to the right thumb, freeing a regular finger position and allowing a more flexible vowel distribution.
+
+- **QU optimization:** The `Q` key produces `qu` by default, with standalone `q` accessible through tap dance.
+
+- **C combo:** The letter `C` is accessed through the `S + T` combo, freeing a dedicated key position.
+
+- **Punctuation combo:** Pressing `,` and `.` together produces `;`, reducing the need for dedicated punctuation keys.
+
+- **Flexible Shift access:** Shift can be accessed by holding Space or through home-row modifiers, depending on personal preference and keyboard configuration.
+
+- **Symmetrical modifiers:** Common modifiers are distributed across both hands, allowing modifier shortcuts without requiring dedicated outer-column keys.
+
+  | Modifier | Left hand | Right hand |
+  |---|---|---|
+  | Ctrl | V | K |
+  | Alt | M | Y |
+  | Super | J | X |
+  | Shift | T | H |
+
+- **Modular accent layers:** Language-specific characters are organized into dedicated accent layers, preserving a consistent base layout across languages.
+
+- **Language-specific extensibility:** The shared architecture provides a foundation for developing specialized variants without requiring users to learn an entirely different layout.
 
 
-**1. Q defaults to QU**
+## Trade-offs and limitations
 
-The letter `q` is generally followed by `u` in the languages considered. Instead of requiring two separate keystrokes for this frequent combination, the Q key produces `qu` directly.
+PolyGLoT introduces compromises in pursuit of multilingual ergonomic performance.
 
-A tap dance provides access to standalone `q` when needed, preserving compatibility with words and foreign terms that do not follow the usual pattern.
+### Learning curve
 
-**2. COMBO T S -> C**
+Moving `E`, one of the most frequently used letters across the supported languages, to the thumb cluster represents a significant departure from conventional keyboard layouts.
 
-**3. Space-aware thumb bigram optimization**
+Users who are unfamiliar with thumb-alpha layouts may require a longer adaptation period to develop the necessary muscle memory.
 
-When evaluating thumb usage, spaces must also be considered as part of the typing corpus.
+### Combo-dependent letter access
 
-Moving frequently used characters to thumb keys can introduce additional same-finger bigrams involving the space key. Examples include `c + space` and `é + space`, when both characters and the space key are assigned to the same thumb.
+The letter `C` does not have a dedicated key and is accessed through a combo instead.
 
-These sequences may increase SFB even when letter-to-letter bigram statistics look favorable.
+Although this frees a valuable key position, it introduces an additional coordination requirement that may affect typing fluency, particularly during the learning period.
 
-One possible mitigation is a `ce` macro that outputs a space, allowing the user to avoid directly typing certain letter-space sequences with the same thumb.
+### Hand balance
 
-This highlights an important consideration in thumb-based layouts: ergonomic evaluation should include character-to-space transitions, not just letter combinations.
+Although PolyGLoT achieves low same-finger bigrams and competitive effort scores, an even distribution of workload between both hands has not been achieved across all languages.
 
-### Design trade-offs
+German, in particular, presents a finger-key workload imbalance of approximately 26 percentage points, with around 63% of usage on the left hand and 37% on the right, excluding thumbs and spaces.
 
-The 2T version is not intended to be universally superior in every metric. 
-
-The goal is to understand these trade-offs and identify a configuration that performs well across the supported languages.
+This imbalance remains an opportunity for further optimization, especially through language-specific variants.
 
 ## LayerBench results
 
-Despite being designed as a multilingual foundation, PolyGLoT achieves strong results in English, considering Effort and Same-Finger Bigrams (SFB).
 
-Achieving strong results in both metrics simultaneously is noteworthy, especially considering that English is only one of the six languages considered in the project's design.
+Despite being designed as a multilingual foundation rather than being optimized for a single language, PolyGLoT achieves competitive results across all six supported languages, particularly in effort, same-finger bigrams, lateral stretches, and redirects.
+
+Its ergonomic performance also remains competitive when spaces and Shift activations are included in the analysis, providing a more representative view of everyday typing.
+
+The goal is not to maximize a single metric, but to achieve consistently good results across multiple languages while maintaining a shared ergonomic architecture.
+
 
 [PolyGLoT](https://layerbench.github.io/)
 
