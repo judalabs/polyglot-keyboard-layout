@@ -83,7 +83,7 @@ Its ergonomic performance also remains competitive when spaces and Shift activat
 The goal is not to maximize a single metric, but to achieve consistently good results across multiple languages while maintaining a shared ergonomic architecture.
 
 
-[PolyGLoT](https://layerbench.github.io/)
+[PolyGLoT](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot)
 
 ### Comparisons 
 
