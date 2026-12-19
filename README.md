@@ -48,6 +48,13 @@ Accents - Mainly French & German
 
 - **Language-specific extensibility:** The shared architecture provides a foundation for developing specialized variants without requiring users to learn an entirely different layout.
 
+### Language-specific adaptations
+
+One possible optimization for Italian, French, and German is swapping the positions of `Z` and `B`.
+
+This adjustment moves `Z` from the pinky to the ring finger, potentially improving finger workload distribution and typing comfort depending on the language.
+
+Such minor adaptations can be introduced without significantly changing the core layout or compromising existing muscle memory. Their benefits should be evaluated individually using the corresponding language corpus.
 
 ## Trade-offs and limitations
 
