@@ -14,13 +14,14 @@ Its design focuses on:
 - Balanced finger workload.
 
 Base Layer
-<img width="1189" height="462" alt="image" src="https://github.com/user-attachments/assets/630db146-666a-4f42-8c37-a2380c16676d" />
+<img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/9bfa6faf-665e-41a0-bd34-92a010bf1722" />
 
 Accents - Mainly Portuguese, Spanish and French
-<img width="1171" height="512" alt="image" src="https://github.com/user-attachments/assets/6ce7f434-9eaa-481f-b582-d086da44a6e1" />
+<img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/8829ea0a-608c-4829-a834-4a735d915006" />
 
 Accents - Mainly French & German
-<img width="1171" height="512" alt="image" src="https://github.com/user-attachments/assets/e94aa32e-ed63-4704-95fa-aaa8366f1170" />
+<img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/1d5acb34-9b0a-4af3-ae33-f189b27143b1" />
+
 
 **1. Q defaults to QU**
 
