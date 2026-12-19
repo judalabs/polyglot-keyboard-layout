@@ -52,9 +52,7 @@ Accents - Mainly French & German
 
 One possible optimization for Italian, French, and German is swapping the positions of `Z` and `B`.
 
-This adjustment moves `Z` from the pinky to the ring finger, potentially improving finger workload distribution and typing comfort depending on the language.
-
-Such minor adaptations can be introduced without significantly changing the core layout or compromising existing muscle memory. Their benefits should be evaluated individually using the corresponding language corpus.
+This adjustment moves `Z` from the pinky to the ring finger, slightly improving sfb, inrolls and/or pinky usage.
 
 ## Trade-offs and limitations
 
