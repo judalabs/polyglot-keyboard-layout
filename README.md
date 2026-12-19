@@ -25,7 +25,7 @@ Accents - Mainly French & German
 
 **1. Q defaults to QU**
 
-The letter `q` is overwhelmingly followed by `u` in the languages considered. Instead of requiring two separate keystrokes for this frequent combination, the Q key produces `qu` directly.
+The letter `q` is generally followed by `u` in the languages considered. Instead of requiring two separate keystrokes for this frequent combination, the Q key produces `qu` directly.
 
 A tap dance provides access to standalone `q` when needed, preserving compatibility with words and foreign terms that do not follow the usual pattern.
 
@@ -45,9 +45,7 @@ This highlights an important consideration in thumb-based layouts: ergonomic eva
 
 ### Design trade-offs
 
-The two versions are evaluated across multiple languages and ergonomic metrics.
-
-The 2T version is not intended to be universally superior in every metric. Changes in key placement can affect hand alternation, rolls, redirects, finger travel, and thumb activity differently depending on the language.
+The 2T version is not intended to be universally superior in every metric. 
 
 The goal is to understand these trade-offs and identify a configuration that performs well across the supported languages.
 
@@ -57,7 +55,7 @@ Despite being designed as a multilingual foundation, PolyGLoT achieves strong re
 
 Achieving strong results in both metrics simultaneously is noteworthy, especially considering that English is only one of the six languages considered in the project's design.
 
-[PolyGLoT](https://layerbench.github.io/) / [PolyGLoT-2T](https://layerbench.github.io/analyze?corpus=en-general&layout=community%3Apolyglot-2t)
+[PolyGLoT](https://layerbench.github.io/)
 
 ### Comparisons 
 
