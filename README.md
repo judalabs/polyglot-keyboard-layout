@@ -16,10 +16,10 @@ Its design focuses on:
 Base Layer
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/9bfa6faf-665e-41a0-bd34-92a010bf1722" />
 
-Accents - Mainly Portuguese, Spanish and French
+Accents 1 - Mainly Portuguese, Spanish, Italian and French
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/8829ea0a-608c-4829-a834-4a735d915006" />
 
-Accents - Mainly French & German
+Accents 2 - Mainly French & German
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/1d5acb34-9b0a-4af3-ae33-f189b27143b1" />
 ## Layout traits
 
