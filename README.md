@@ -7,11 +7,13 @@ PolyGLoT is an experimental keyboard layout designed to establish a balanced erg
 Its current scope includes English, Portuguese, Spanish, French, Italian, and German.
 
 Its design focuses on:
-- Low same-finger usage.
-- Efficient hand alternation.
-- Comfortable inward rolls.
-- Reduced outward rolls and redirects.
-- Balanced finger workload.
+- Low same-finger usage (max 1.1%)
+- Efficient hand alternation. (min 37%)
+- Inward over outward rolls
+- reduced redirects (max 5%)
+- Balanced finger workload
+- All primary characters are accessible directly from the base layer
+- High home-row utilization (> 65%)
 
 Base Layer
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/9bfa6faf-665e-41a0-bd34-92a010bf1722" />
