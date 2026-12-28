@@ -19,7 +19,7 @@ Base Layer
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/9bfa6faf-665e-41a0-bd34-92a010bf1722" />
 
 ```
-for ansi/iso
+for cyanophage
 p g l m j  x y o u q
 n s r t v  k h a i c
 z b w d =  - f / , .
