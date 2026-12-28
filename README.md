@@ -18,6 +18,12 @@ Its design focuses on:
 Base Layer
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/9bfa6faf-665e-41a0-bd34-92a010bf1722" />
 
+```
+p g l m j  x y o ' q
+n s r t v  k h a i u
+z b w d =  - f / , .
+space/acc  e
+```
 Accents 1 - Mainly Portuguese, Spanish, Italian and French
 <img width="1195" height="454" alt="image" src="https://github.com/user-attachments/assets/8829ea0a-608c-4829-a834-4a735d915006" />
 
