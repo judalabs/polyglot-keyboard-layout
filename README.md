@@ -16,7 +16,7 @@ Its design focuses on:
 - High home-row utilization (> 65%)
 
 Base Layer
-<img width="1199" height="476" alt="image" src="https://github.com/user-attachments/assets/613cad65-012d-41d2-9abd-8ca4e759e914" />
+<img width="1192" height="541" alt="image" src="https://github.com/user-attachments/assets/fb8d934c-4f4e-4755-a1c8-af75097265b9" />
 
 
 Accents
