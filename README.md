@@ -185,6 +185,7 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 
 ### SFB results including space and shift
 <img width="584" height="432" alt="chart-bar" src="https://github.com/user-attachments/assets/a71e73e1-36ee-4156-9eb4-f108be8b0c7a" />
+
 When Space and Shift are enabled, PolyGLoT's SFB remains below 1% in all six languages: English 0.59%, Portuguese 0.37%, Spanish 0.22%, French 0.44%, German 0.97%, and Italian 0.60%.
 
 ## Design philosophy
