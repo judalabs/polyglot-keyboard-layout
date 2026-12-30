@@ -9,12 +9,9 @@ Its current scope includes English, Portuguese, Spanish, French, Italian, and Ge
 Its design focuses on:
 - Low same-finger usage (max 1.1%)
 - Efficient hand alternation. (min 37%)
-- Inward over outward rolls
 - reduced redirects (max 5%)
-- Balanced finger workload
-- All primary characters are accessible directly from the base layer
-- High home-row utilization (> 65%)
-
+- Low pinky usage (max pinky off home 2.8%)
+  
 Base Layer
 <img width="1192" height="541" alt="image" src="https://github.com/user-attachments/assets/fb8d934c-4f4e-4755-a1c8-af75097265b9" />
 
