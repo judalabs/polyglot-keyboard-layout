@@ -13,11 +13,11 @@ Its design focuses on:
 - Low pinky usage (max pinky off home 2.8%)
   
 Base Layer
-<img width="1192" height="541" alt="image" src="https://github.com/user-attachments/assets/fb8d934c-4f4e-4755-a1c8-af75097265b9" />
-
+<img width="1387" height="625" alt="image" src="https://github.com/user-attachments/assets/79881510-7450-49a3-8734-ebb541de3269" />
 
 Accents
-<img width="1196" height="562" alt="image" src="https://github.com/user-attachments/assets/40d55841-87f6-404c-89fa-5ed8150335b7" />
+<img width="1387" height="625" alt="image" src="https://github.com/user-attachments/assets/c46e6b89-e0e1-493d-b2ce-df666e344ef4" />
+
 
 ```
 simplified base version for cyanophage
