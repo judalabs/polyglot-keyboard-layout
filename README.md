@@ -92,8 +92,9 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 ### Comparisons 
 
 #### English
+<img width="1360" height="522" alt="image" src="https://github.com/user-attachments/assets/11fe3254-1bb7-4652-ab93-99803ace8144" />
 
-| Metric | PolyGLoT | QWERTY | Dvorak | Colemak-DH | Hands Down Neu | SNTH | Sturdy | Anymak:END |
+<!-- | Metric | PolyGLoT | QWERTY | Dvorak | Colemak-DH | Hands Down Neu | SNTH | Sturdy | Anymak:END |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effort ↓ | 70.74 | 123.57 | 92.01 | 76.00 | 85.34 | 89.12 | 83.17 | 82.47 |
 | SFB ↓ | 0.62% | 5.41% | 2.19% | 1.13% | 0.96% | 0.49% | 0.78% | 1.39% |
@@ -104,11 +105,11 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Outward Rolls ↑ | 22.17% | 17.25% | 15.46% | 21.10% | 10.93% | 15.72% | 24.50% | 14.04% |
 | Redirects ↓ | 2.91% | 13.24% | 3.04% | 10.51% | 2.59% | 4.50% | 5.42% | 2.58% |
 | Pinky Off Home ↓ | 1.73% | 2.38% | 4.59% | 0.24% | 3.17% | 4.79% | 2.47% | 2.39% |
-| Hand Balance ↓ | 9.99% | 14.88% | 10.15% | 4.24% | 5.24% | 3.31% | 10.71% | 5.26% |
+| Hand Balance ↓ | 9.99% | 14.88% | 10.15% | 4.24% | 5.24% | 3.31% | 10.71% | 5.26% | -->
 
 #### Portuguese
 
-| Metric | PolyGLoT | Romak | Magic Romak | Anymak:END |
+<!-- | Metric | PolyGLoT | Romak | Magic Romak | Anymak:END |
 | --- | --- | --- | --- | --- |
 | Effort ↓ | 75.48 | 77.12 | 75.29 | 105.73 |
 | SFB ↓ | 0.39% | 1.65% | 1.70% | 1.61% |
@@ -119,11 +120,13 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Outward Rolls ↑ | 16.47% | 17.63% | 17.40% | 11.96% |
 | Redirects ↓ | 2.89% | 10.16% | 10.88% | 2.81% |
 | Pinky Off Home ↓ | 2.70% | 0.07% | 0.00% | 3.69% |
-| Hand Balance ↓ | 2.58% | 19.66% | 19.26% | 3.24% |
+| Hand Balance ↓ | 2.58% | 19.66% | 19.26% | 3.24% | -->
+<img width="1360" height="522" alt="image" src="https://github.com/user-attachments/assets/fae97eb0-7e8e-49eb-8699-acbd52201b79" />
+
 
 #### Spanish
 
-| Metric | PolyGLoT | T-34 | Hands Down Gold | Anymak:END |
+<!-- | Metric | PolyGLoT | T-34 | Hands Down Gold | Anymak:END |
 | --- | --- | --- | --- | --- |
 | Effort ↓ | 74.45 | 87.07 | 73.63 | 94.58 |
 | SFB ↓ | 0.23% | 0.50% | 1.95% | 1.42% |
@@ -134,11 +137,12 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Outward Rolls ↑ | 14.03% | 15.52% | 10.66% | 15.18% |
 | Redirects ↓ | 3.55% | 9.29% | 2.66% | 2.70% |
 | Pinky Off Home ↓ | 2.68% | 2.95% | 0.70% | 2.03% |
-| Hand Balance ↓ | 8.45% | 8.14% | 3.52% | 0.30% |
+| Hand Balance ↓ | 8.45% | 8.14% | 3.52% | 0.30% | -->
+<img width="1360" height="522" alt="image" src="https://github.com/user-attachments/assets/53bb773b-5630-46ba-bdec-6918e944b4c2" />
 
 #### French
 
-| Metric | PolyGLoT | BÉPO | Anymak:END |
+<!-- | Metric | PolyGLoT | BÉPO | Anymak:END |
 | --- | --- | --- | --- |
 | Effort ↓ | 73.87 | 96.32 | 102.85 |
 | SFB ↓ | 0.50% | 1.79% | 1.94% |
@@ -149,11 +153,13 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Outward Rolls ↑ | 24.71% | 16.61% | 15.35% |
 | Redirects ↓ | 3.53% | 3.66% | 3.81% |
 | Pinky Off Home ↓ | 2.86% | 3.19% | 2.89% |
-| Hand Balance ↓ | 11.59% | 1.55% | 2.34% |
+| Hand Balance ↓ | 11.59% | 1.55% | 2.34% | -->
+<img width="1360" height="512" alt="image" src="https://github.com/user-attachments/assets/2de0b78d-85fb-4e4c-88d7-629f34dcc550" />
+
 
 #### German
 
-| Metric | PolyGLoT | QWERTY | Neo 2 | Anymak:END |
+<!-- | Metric | PolyGLoT | QWERTY | Neo 2 | Anymak:END |
 | --- | --- | --- | --- | --- |
 | Effort ↓ | 73.08 | 126.44 | 122.57 | 87.47 |
 | SFB ↓ | 1.05% | 7.50% | 3.38% | 1.43% |
@@ -164,10 +170,13 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Outward Rolls ↑ | 15.72% | 17.38% | 27.15% | 13.54% |
 | Redirects ↓ | 4.70% | 12.77% | 5.13% | 4.27% |
 | Pinky Off Home ↓ | 2.73% | 2.24% | 5.06% | 1.99% |
-| Hand Balance ↓ | 24.98% | 20.62% | 3.86% | 5.84% |
+| Hand Balance ↓ | 24.98% | 20.62% | 3.86% | 5.84% | -->
+<img width="1360" height="512" alt="image" src="https://github.com/user-attachments/assets/48b28541-ad95-4794-b1f8-08c1d2810941" />
+
+
 
 #### Italian
-
+<!-- 
 | Metric | PolyGLoT | QWERTY | Hands Down Vibranium | Anymak:END |
 | --- | --- | --- | --- | --- |
 | Effort ↓ | 72.48 | 128.47 | 74.74 | 81.39 |
@@ -179,7 +188,9 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Outward Rolls ↑ | 12.13% | 17.19% | 7.87% | 13.90% |
 | Redirects ↓ | 2.66% | 13.42% | 0.75% | 3.06% |
 | Pinky Off Home ↓ | 2.70% | 4.30% | 2.61% | 2.15% |
-| Hand Balance ↓ | 4.82% | 9.43% | 6.99% | 0.77% |
+| Hand Balance ↓ | 4.82% | 9.43% | 6.99% | 0.77% | -->
+<img width="1360" height="512" alt="image" src="https://github.com/user-attachments/assets/ae8cc6f4-428d-4e74-a050-f723c71d7e49" />
+
 
 ### SFB results including space and shift
 <img width="584" height="432" alt="chart-bar" src="https://github.com/user-attachments/assets/a71e73e1-36ee-4156-9eb4-f108be8b0c7a" />
