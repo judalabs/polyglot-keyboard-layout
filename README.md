@@ -89,7 +89,8 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 ### Comparisons 
 
 #### English
-<img width="1360" height="522" alt="image" src="https://github.com/user-attachments/assets/11fe3254-1bb7-4652-ab93-99803ace8144" />
+<img width="1215" height="602" alt="image" src="https://github.com/user-attachments/assets/2cd35f0f-d6b4-42b3-8849-85300912def4" />
+
 
 <!-- | Metric | PolyGLoT | QWERTY | Dvorak | Colemak-DH | Hands Down Neu | SNTH | Sturdy | Anymak:END |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -118,7 +119,8 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Redirects ↓ | 2.89% | 10.16% | 10.88% | 2.81% |
 | Pinky Off Home ↓ | 2.70% | 0.07% | 0.00% | 3.69% |
 | Hand Balance ↓ | 2.58% | 19.66% | 19.26% | 3.24% | -->
-<img width="1360" height="522" alt="image" src="https://github.com/user-attachments/assets/fae97eb0-7e8e-49eb-8699-acbd52201b79" />
+<img width="1216" height="551" alt="image" src="https://github.com/user-attachments/assets/6a4911a6-3e2d-4f26-a5a6-c9653e023768" />
+
 
 
 #### Spanish
@@ -135,7 +137,8 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Redirects ↓ | 3.55% | 9.29% | 2.66% | 2.70% |
 | Pinky Off Home ↓ | 2.68% | 2.95% | 0.70% | 2.03% |
 | Hand Balance ↓ | 8.45% | 8.14% | 3.52% | 0.30% | -->
-<img width="1360" height="522" alt="image" src="https://github.com/user-attachments/assets/53bb773b-5630-46ba-bdec-6918e944b4c2" />
+<img width="1216" height="551" alt="image" src="https://github.com/user-attachments/assets/2febdb3c-3721-4085-a1d8-67bbe71693d8" />
+
 
 #### French
 
@@ -151,7 +154,8 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Redirects ↓ | 3.53% | 3.66% | 3.81% |
 | Pinky Off Home ↓ | 2.86% | 3.19% | 2.89% |
 | Hand Balance ↓ | 11.59% | 1.55% | 2.34% | -->
-<img width="1360" height="512" alt="image" src="https://github.com/user-attachments/assets/2de0b78d-85fb-4e4c-88d7-629f34dcc550" />
+<img width="1216" height="551" alt="image" src="https://github.com/user-attachments/assets/ca21f4ec-1202-4cda-8e48-07acd34a999c" />
+
 
 
 #### German
@@ -168,7 +172,8 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Redirects ↓ | 4.70% | 12.77% | 5.13% | 4.27% |
 | Pinky Off Home ↓ | 2.73% | 2.24% | 5.06% | 1.99% |
 | Hand Balance ↓ | 24.98% | 20.62% | 3.86% | 5.84% | -->
-<img width="1360" height="512" alt="image" src="https://github.com/user-attachments/assets/48b28541-ad95-4794-b1f8-08c1d2810941" />
+<img width="1216" height="551" alt="image" src="https://github.com/user-attachments/assets/827a5956-cec1-4e51-b098-4fa39a42a9bb" />
+
 
 
 
@@ -186,7 +191,8 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 | Redirects ↓ | 2.66% | 13.42% | 0.75% | 3.06% |
 | Pinky Off Home ↓ | 2.70% | 4.30% | 2.61% | 2.15% |
 | Hand Balance ↓ | 4.82% | 9.43% | 6.99% | 0.77% | -->
-<img width="1360" height="512" alt="image" src="https://github.com/user-attachments/assets/ae8cc6f4-428d-4e74-a050-f723c71d7e49" />
+<img width="1216" height="551" alt="image" src="https://github.com/user-attachments/assets/42a6ac67-d0ce-4621-a460-0f06d32265e3" />
+
 
 
 ### SFB results including space and shift
