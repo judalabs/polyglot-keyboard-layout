@@ -58,7 +58,7 @@ PolyGLoT introduces compromises in pursuit of multilingual ergonomic performance
 
 Moving `E`, one of the most frequently used letters across the supported languages, to the thumb cluster represents a significant departure from conventional keyboard layouts.
 
-Users who are unfamiliar with thumb-alpha layouts may require a longer adaptation period to develop the necessary muscle memory.
+Users who are unfamiliar with thumb-alpha layouts may require a longer adaptation period to develop the necessary muscle memory. (it took me 3 days to get used to, coming from dsthk layout)
 
 ### Combo-dependent letter access
 
