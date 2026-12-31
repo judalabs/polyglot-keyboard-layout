@@ -18,9 +18,9 @@ Accents
 
 ```
 simplified base version for cyanophage
-p g l m j  x y o u q
+x g l m j  t y o u q
 n s r t v  k h a i c
-z b w d =  - f / , .
+z b w d =  - p / , .
         |  e
 ```
 
