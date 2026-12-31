@@ -18,7 +18,7 @@ Accents
 
 ```
 simplified base version for cyanophage
-x g l m j  t y o u q
+x g l m j  f y o u q
 n s r t v  k h a i c
 z b w d =  - p / , .
         |  e
@@ -36,7 +36,7 @@ z b w d =  - p / , .
 
 - **Punctuation combo:** Pressing `,` and `.` together produces `;`, reducing the need for dedicated punctuation keys.
 
-- **Flexible Shift access:** Shift can be accessed by holding Space or through home-row modifiers, depending on personal preference and keyboard configuration.
+- **Shift access:** Shift can be accessed by holding Space.
 
 - **Symmetrical modifiers:** Common modifiers are distributed across both hands, allowing modifier shortcuts without requiring dedicated outer-column keys. One exception is the Shift which is easily accessed by holding space. 
 
@@ -46,9 +46,9 @@ z b w d =  - p / , .
   | Alt | M | Y |
   | Super | J | X |
 
-- **Modular accent layers:** Language-specific characters are organized into dedicated accent layers, preserving a consistent base layout across languages.
+- **Modular accent layer:** Language-specific characters are organized into dedicated accent layer.
 
-- **Language-specific extensibility:** The shared architecture provides a foundation for developing specialized variants without requiring users to learn an entirely different layout.
+- **Language-specific extensibility:** The shared architecture provides a foundation for developing specialized variants without requiring users to learn an entirely different layout. one example is the PH variant for romance languages.
 
 ## Trade-offs and limitations
 
