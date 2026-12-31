@@ -1,13 +1,10 @@
 # PolyGLoT keyboard layout
 
-A multilingual ergonomic thumb-alpha keyboard layout designed as a foundation for language-specific optimization.
-
-PolyGLoT is an experimental keyboard layout designed to establish a balanced ergonomic foundation across multiple languages, while maintaining a consistent architecture that can be further optimized for individual languages.
-
-Its current scope includes English, Portuguese, Spanish, French, Italian, and German.
+A multilingual ergonomic thumb-alpha keyboard layout designed as a foundation for language-specific optimization. Its current scope includes English, Portuguese, Spanish, French, Italian, and German.
 
 Its design focuses on:
 - Low same-finger usage (max 1.1%)
+- Low effort (max 73 - layout docs)
 - Efficient hand alternation. (min 37%)
 - reduced redirects (max 5%)
 - Low pinky usage (max pinky off home 2.8%)
