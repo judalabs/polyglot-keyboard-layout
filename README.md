@@ -1,6 +1,8 @@
 # PolyGLoT keyboard layout
 
-A multilingual ergonomic thumb-alpha keyboard layout designed as a foundation for language-specific optimization. Its current scope includes English, Portuguese, Spanish, French, Italian, and German.
+PolyGLoT is an experimental multilingual thumb-alpha keyboard layout designed to provide a shared ergonomic foundation for English, Portuguese, Spanish, French, Italian, and German.
+
+Rather than optimizing for a single language, it aims to deliver consistent ergonomic performance across languages while preserving a familiar architecture for language-specific adaptations.
 
 Its design focuses on:
 - Low same-finger usage (max 1.1%)
@@ -26,8 +28,6 @@ z b w d =  - p / , .
 
 ## Layout traits
 
-- **Multilingual architecture:** A shared base layout designed for English, Portuguese, Spanish, French, Italian, and German.
-
 - **Thumb-alpha:** The letter `E` is assigned to the right thumb, freeing a regular finger position and allowing a more flexible vowel distribution.
 
 - **QU optimization:** The `Q` key produces `qu` by default, with standalone `q` accessible through tap dance.
@@ -36,7 +36,7 @@ z b w d =  - p / , .
 
 - **Punctuation combo:** Pressing `,` and `.` together produces `;`, reducing the need for dedicated punctuation keys.
 
-- **Shift access:** Shift can be accessed by holding Space.
+- **Shift access:** Shift is accessed by holding Space.
 
 - **Symmetrical modifiers:** Common modifiers are distributed across both hands, allowing modifier shortcuts without requiring dedicated outer-column keys. One exception is the Shift which is easily accessed by holding space. 
 
@@ -200,45 +200,13 @@ The goal is not to maximize a single metric, but to achieve consistently good re
 
 When Space and Shift are enabled, PolyGLoT's SFB remains below 1% in all six languages: English 0.59%, Portuguese 0.37%, Spanish 0.22%, French 0.44%, German 0.97%, and Italian 0.60%.
 
-## Design philosophy
-
-The goal is not to maximize a single metric for one language, but to establish a strong ergonomic baseline that works reasonably well across different languages.
-
-PolyGLoT prioritizes a balanced combination of:
-
-- **Low same-finger usage:** Minimize same-finger bigrams (SFB) and repetitive finger movements.
-- **Hand alternation:** Encourage efficient alternation between hands.
-- **Inward rolls:** Favor comfortable inward rolls where possible.
-- **Fewer redirects:** Minimize awkward directional changes between consecutive keystrokes.
-- **Balanced finger distribution:** Avoid concentrating excessive workload on individual fingers.
-- **Thumb utilization:** Make effective use of thumb keys to expand the available comfortable positions for frequently interacting characters. Moving E to the thumb frees a finger position for another vowel, allowing better vowel distribution and potentially reducing same-finger bigrams across languages. This is particularly relevant to Romance languages, where vowel combinations place additional demands on vowel distribution. However, thumb usage must remain balanced to avoid excessive thumb workload and repetitive activations.
-
-## Language-specific variants
-
-An important direction for PolyGLoT is the development of a common standard for language-specific branches (mini-variants).
-
-Rather than creating completely independent layouts for each language, the idea is to preserve PolyGLoT's core architecture and ergonomic principles while allowing targeted adaptations based on individual language characteristics.
-
-For example:
-
-- **French:** Prioritize frequently used accented characters and language-specific typing patterns.
-- **German:** Accommodate characters such as ä, ö, ü, and ß.
-- **Portuguese and Spanish:** Optimize access to their accented characters and punctuation.
-
-Adaptations could go beyond character placement, allowing individual variants to optimize key distribution, rolls, redirects, and other typing patterns according to their respective language corpora.
-
-The goal is to make specialized layouts easier to develop while retaining a familiar ergonomic foundation and consistent underlying architecture.
-
 ## Project direction
 
 Current and potential areas of development include:
 
-- Refining both multilingual layout versions.
-- Comparing the ergonomic trade-offs of different thumb arrangements.
-- Improving accented-character mappings.
-- Establishing guidelines for language-specific variants.
 - Exploring language-specific optimization without compromising the core architecture.
 - Evaluating additional languages and typing corpora.
+- Improve inward rolls.
 - Comparing ergonomic metrics across different analyzers.
 
 ## Feedback and contributions
