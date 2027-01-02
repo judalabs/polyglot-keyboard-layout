@@ -80,10 +80,10 @@ German, in particular, presents a finger-key workload imbalance of approximately
 
 This imbalance remains an opportunity for further optimization, especially through language-specific variants.
 
-### Trade-offs
 
-- **Rolls:** Competitive roll percentages have not yet been achieved. This remains an area for potential improvement.
-- **WPM:** Maximum achievable typing speed is still being tested to determine the layout's speed ceiling.
+### Rolls 
+
+Competitive roll percentages have not yet been achieved. This remains an area for potential improvement. Maximum achievable typing speed is still being tested, although I'm not a particularly fast typist, so the layout's actual speed ceiling remains unknown.
 
 ## LayerBench results
 
