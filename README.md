@@ -33,6 +33,12 @@ z b w d =  - p / , .
 - **QU optimization:** The `Q` key produces `qu` by default, with standalone `q` accessible through tap dance.
 
 - **C combo:** The letter `C` is accessed through the `S + T` combo, freeing a dedicated key position.
+The **'c' key is implemented as a combo** for several reasons:
+
+  - It's accessible through the index and ring fingers, which have relatively similar finger lengths.
+  - It remains on the home row, avoiding the need to reach for another key or activate a layer.
+  - It introduces no significant SFBs or redirects.
+  - Personally, I use a dedicated layer for shortcuts, so the 'c' combo doesn't interfere with common shortcuts such as copy (Ctrl+C).
 
 - **Punctuation combo:** Pressing `,` and `.` together produces `;`, reducing the need for dedicated punctuation keys.
 
